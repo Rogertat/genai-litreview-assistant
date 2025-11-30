@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+requests
+langchain
+langchain-groq
+
+# Optional helpers for loading env vars locally.
+python-dotenv

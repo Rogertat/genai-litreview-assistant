@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GenAI Literature Review Assistant</title>
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <p class="badge">Multi-Agent • Groq • Tavily • LangChain</p>
+      <h1>GenAI Literature Review Assistant</h1>
+      <p class="subtitle">
+        Ask clinical questions about drugs, diseases, or outcomes and receive concise summaries
+        of relevant articles filtered through Tavily and Groq.
+      </p>
+    </header>
+
+    <main class="app-grid">
+      <section class="panel chat-panel">
+        <div class="panel-header">
+          <h2>Chat</h2>
+        </div>
+        <div id="chat-log" class="chat-log"></div>
+        <p id="thinking-indicator" class="thinking-indicator" hidden>Assistant is thinking…</p>
+        <form id="chat-form" class="chat-form">
+          <textarea
+            id="chat-input"
+            rows="2"
+            placeholder="Start with a biomedical topic..."
+          ></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+
+      <section class="panel articles-panel">
+        <div class="panel-header">
+          <div>
+            <h2>Matched Articles</h2>
+            <p id="current-topic" class="current-topic">Current topic: waiting for you to ask a question.</p>
+          </div>
+        </div>
+        <div id="articles-list" class="articles-list"></div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      Demo inspired by literature review workflows. Ask a question to see how the agents collaborate
+      to find and summarize evidence.
+    </footer>
+
+    <script src="/assets/app.js" defer></script>
+  </body>
+</html>
